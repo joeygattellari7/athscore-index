@@ -1,132 +1,155 @@
 athlete,perf,games
-Wojciech Szczesny,21.3,0.5
-Dominik Livakovic,31.8,1.0
-Joan García,57.7,11.5
-Eric García,59.4,7.8
-João Cancelo,53.9,5.6
-Andreas Christensen,55.8,4.8
-Jules Koundé,50.0,4.0
-Gerard Martín,65.2,9.4
-Alejandro Balde,33.2,1.1
-Pau Cubarsí,66.6,8.7
-Xavi Espart,60.0,7.2
-Frenkie de Jong,37.1,2.6
-Dani Olmo,62.9,4.1
-Rodri,55.6,7.7
-Pedri,60.7,10.4
-Gavi,38.0,1.8
-Fermín López,78.2,9.4
-Marc Bernal,52.0,5.8
-Brian Fariñas,33.3,1.5
-Gabriel Jesus,56.6,2.5
-Raphinha,77.2,10.0
-Anthony Gordon,60.5,7.8
-Karim Adeyemi,55.8,5.4
-Lamine Yamal,79.0,12.1
-Hamza Abdelkarim,25.1,0.1
-Jan Oblak,64.0,14.0
-Cristian Romero,55.0,4.8
-Alejandro Grimaldo,70.0,12.4
-Robin Le Normand,55.7,5.3
-Dávid Hancko,70.5,12.4
-Marc Pubill,59.1,9.5
-Jorge Domínguez,32.2,0.5
-Daniel Martinez,35.4,1.5
-Rodrigo Mendoza,36.4,2.0
-Koke,46.3,7.2
-Marcos Llorente,52.0,11.6
-Lee Kang-In,59.9,9.7
-Morten Hjulmand,45.2,7.5
-Johnny Cardoso,49.1,4.4
-Álex Baena,78.2,9.9
-Pablo Barrios,50.1,8.5
-Alexander Sørloth,30.2,1.2
-Ademola Lookman,45.0,6.8
-Jonathan David,60.5,4.0
-Julián Álvarez,61.8,6.5
-Giuliano Simeone,56.2,11.5
-Arnau Ortiz,33.3,1.7
-Thibaut Courtois,58.7,13.0
-Andriy Lunin,41.9,1.0
-Antonio Rüdiger,51.3,3.4
-Denzel Dumfries,41.2,5.0
-Trent Alexander-Arnold,45.4,4.6
+Wojciech Szczesny,21.0,0.5
+Dominik Livakovic,31.3,1.0
+Joan García,57.0,11.5
+Eric García,58.7,7.8
+João Cancelo,52.9,5.6
+Andreas Christensen,54.9,4.8
+Jules Koundé,49.4,4.0
+Gerard Martín,64.2,9.4
+Alejandro Balde,33.1,1.1
+Pau Cubarsí,65.7,8.7
+Xavi Espart,59.4,7.2
+Frenkie de Jong,36.7,2.6
+Dani Olmo,62.3,4.1
+Rodri,55.0,7.7
+Pedri,60.0,10.4
+Gavi,37.7,1.8
+Fermín López,77.6,9.4
+Marc Bernal,51.0,5.8
+Brian Fariñas,33.0,1.5
+Gabriel Jesus,56.1,2.5
+Raphinha,76.5,10.0
+Anthony Gordon,59.9,7.8
+Karim Adeyemi,54.8,5.4
+Lamine Yamal,78.9,12.1
+Hamza Abdelkarim,24.7,0.1
+Jan Oblak,64.2,14.0
+Cristian Romero,55.5,4.8
+Alejandro Grimaldo,70.7,12.4
+Robin Le Normand,56.2,5.3
+Dávid Hancko,71.1,12.4
+Marc Pubill,59.8,9.5
+Jorge Domínguez,32.9,0.5
+Daniel Martinez,36.0,1.5
+Rodrigo Mendoza,36.3,2.0
+Koke,46.2,7.2
+Marcos Llorente,51.9,11.6
+Lee Kang-In,59.8,9.7
+Morten Hjulmand,45.1,7.5
+Johnny Cardoso,49.0,4.4
+Álex Baena,78.1,9.9
+Pablo Barrios,50.0,8.5
+Alexander Sørloth,29.9,1.2
+Ademola Lookman,44.7,6.8
+Jonathan David,60.4,4.0
+Julián Álvarez,61.6,6.5
+Giuliano Simeone,55.9,11.5
+Arnau Ortiz,33.0,1.7
+Thibaut Courtois,58.8,13.0
+Andriy Lunin,42.0,1.0
+Antonio Rüdiger,51.6,3.4
+Denzel Dumfries,41.8,5.0
+Trent Alexander-Arnold,45.9,4.6
 Éder Militão,48.2,0.1
-Ibrahima Konaté,59.1,13.0
-Marc Cucurella,59.3,10.6
-Álvaro Carreras,45.7,3.4
-Dean Huijsen,65.2,11.6
-Bernardo Silva,47.3,7.2
-Federico Valverde,54.6,11.3
+Ibrahima Konaté,59.7,13.0
+Marc Cucurella,59.8,10.6
+Álvaro Carreras,46.1,3.4
+Dean Huijsen,65.6,11.6
+Bernardo Silva,47.2,7.2
+Federico Valverde,54.5,11.3
 Brahim Díaz,34.3,2.2
-Aurélien Tchouaméni,47.8,7.5
-Eduardo Camavinga,42.7,4.1
-Jude Bellingham,71.2,12.6
-Arda Güler,71.0,9.9
-Thiago Pitarch,29.1,0.0
-Kylian Mbappé,77.7,13.9
-Vinícius Júnior,52.7,7.9
-Endrick,34.9,1.1
+Aurélien Tchouaméni,47.7,7.5
+Eduardo Camavinga,42.6,4.1
+Jude Bellingham,71.0,12.6
+Arda Güler,70.8,9.9
+Thiago Pitarch,29.0,0.0
+Kylian Mbappé,77.6,13.9
+Vinícius Júnior,52.4,7.9
+Endrick,34.7,1.1
 Carlos Espí,53.8,0.8
-Yan Diomande,54.1,9.2
-Álvaro Valles,61.4,14.0
-Marc Bartra,62.0,7.9
-Héctor Bellerín,54.0,11.1
-Diego Llorente,46.5,4.2
-Fran García,54.3,10.8
-Junior Firpo,38.8,2.2
-Natan,64.2,12.0
-Valentín Gómez,53.0,4.9
-Ángel Ortiz,41.3,2.6
-Rodrigo Riquelme,54.2,5.4
-Isco,62.4,8.8
+Yan Diomande,53.8,9.2
+Álvaro Valles,61.5,14.0
+Marc Bartra,62.4,7.9
+Héctor Bellerín,54.8,11.1
+Diego Llorente,46.9,4.2
+Fran García,55.1,10.8
+Junior Firpo,39.3,2.2
+Natan,64.8,12.0
+Valentín Gómez,53.4,4.9
+Ángel Ortiz,41.7,2.6
+Rodrigo Riquelme,54.1,5.4
+Isco,62.3,8.8
 Dani Ceballos,43.3,2.9
-Giovani Lo Celso,50.5,1.0
-Pablo Fornals,51.7,10.6
-Marc Roca,45.9,10.6
+Giovani Lo Celso,50.4,1.0
+Pablo Fornals,51.6,10.6
+Marc Roca,45.8,10.6
 Álvaro Fidalgo,29.4,0.7
-Nelson Deossa,45.7,5.3
-Facundo Bernal,36.3,5.2
-Aitor Ruibal,29.1,1.4
-Troy Parrott,44.1,4.9
-Antony,46.2,9.3
-Abde Ezzalzouli,49.3,9.4
-Cucho Hernández,51.0,7.2
-José Morante,51.9,0.4
-Álex Remiro,47.2,12.0
-Unai Marrero,33.3,1.0
-Igor Zubeldia,41.7,6.9
-Aihen Muñoz,30.9,2.2
-Jon Pacheco,34.5,0.2
-Jon Aramburu,45.7,8.9
-Mamadou Sarr,33.2,6.6
-Héctor Fort,36.8,2.6
-Jon Martín,52.3,10.1
-Luken Beitia,35.4,3.0
-Carlos Soler,56.0,9.7
-Yangel Herrera,40.8,5.7
-Beñat Turrientes,44.6,4.7
-Luka Sucic,56.0,10.6
-Arsen Zakharyan,54.3,0.9
-Pablo Marín,27.4,0.7
-Jon Gorrotxategi,41.5,5.4
-Gonçalo Guedes,51.1,7.2
-Mikel Oyarzabal,52.2,9.7
-Takefusa Kubo,41.7,4.4
-Sergio Gómez,41.3,10.8
-Ander Barrenetxea,48.4,7.0
-Orri Óskarsson,47.6,7.5
-Alex Marchal,31.1,1.2
-Job Ochieng,51.1,3.5
-Julen Agirrezabala,29.6,14.0
-Jorge Salinas,32.2,12.0
-Aarón Martín,16.1,2.7
-Manu (1998),30.0,4.4
-Pablo Ramon,36.1,10.4
-Alvaro Mantilla,28.6,9.0
-Jeanuël Belocian,31.4,9.4
-Pedro Felipe ,29.0,4.3
-Facundo González,27.0,2.7
+Nelson Deossa,45.6,5.3
+Facundo Bernal,36.2,5.2
+Aitor Ruibal,28.8,1.4
+Troy Parrott,43.8,4.9
+Antony,46.0,9.3
+Abde Ezzalzouli,49.0,9.4
+Cucho Hernández,50.7,7.2
+José Morante,52.0,0.4
+Odisseas Vlachodimos,48.8,13.0
+Gabriel Suazo,50.2,13.0
+José Ángel Carmona,25.6,0.9
+Juan Iglesias,51.4,12.8
+Arouna Sangante,35.8,4.0
+Andrés Castrín,51.0,10.5
+Enrique Salas,56.6,11.0
+Julio Díaz,23.7,1.2
+Jon Guridi,40.5,4.6
+Giorgi Kochorashvili,40.6,3.4
+Rubén Vargas,35.0,2.7
+Youssouf Fofana,54.2,8.9
+Lucien Agoumé,40.8,12.7
+Manu Bueno,45.5,1.6
+Nico Guillén,30.5,1.0
+Chidera Ejuke,37.2,5.3
+Alfonso González,29.8,0.7
+Felix Correia,47.4,7.4
+Robbie Ure,43.4,6.7
+Lucas Stassin,42.0,6.0
+Peque,39.0,2.5
+Isaac Romero,51.4,4.7
+Miguel Sierra,41.1,6.3
+Álex Remiro,46.2,12.0
+Unai Marrero,32.9,1.0
+Igor Zubeldia,39.4,6.9
+Aihen Muñoz,29.7,2.2
+Jon Pacheco,33.6,0.2
+Jon Aramburu,43.2,8.9
+Mamadou Sarr,39.4,6.6
+Héctor Fort,35.4,2.6
+Jon Martín,49.6,10.1
+Luken Beitia,33.9,3.0
+Carlos Soler,54.4,9.7
+Yangel Herrera,39.5,5.7
+Beñat Turrientes,43.6,4.7
+Luka Sucic,54.4,10.6
+Arsen Zakharyan,54.0,0.9
+Pablo Marín,27.2,0.7
+Jon Gorrotxategi,40.3,5.4
+Gonçalo Guedes,49.6,7.2
+Mikel Oyarzabal,50.5,9.7
+Takefusa Kubo,40.6,4.4
+Sergio Gómez,39.5,10.8
+Ander Barrenetxea,46.8,7.0
+Orri Óskarsson,46.1,7.5
+Alex Marchal,30.6,1.2
+Job Ochieng,50.2,3.5
+Julen Agirrezabala,29.7,14.0
+Jorge Salinas,32.5,12.0
+Aarón Martín,16.6,2.7
+Manu (1998),30.3,4.4
+Pablo Ramon,36.4,10.4
+Alvaro Mantilla,28.9,9.0
+Jeanuël Belocian,31.7,9.4
+Pedro Felipe ,29.2,4.3
+Facundo González,27.2,2.7
 Matteo Prati,37.9,9.3
 Sergio Canales,50.4,11.5
 Íñigo Sainz,31.4,1.4
@@ -134,292 +157,269 @@ André Almeida,41.5,3.3
 Iván Martín,41.5,10.8
 Maguette Gueye,42.4,1.7
 Andrés Vallecillo,28.8,0.0
-Andrés Martín,39.3,4.2
-Asier Villalibre,34.2,3.0
-Iñigo Vicente,47.7,12.7
-Giorgi Guliashvili,31.0,1.0
-Juan Carlos Arana,26.1,0.7
-Yassir Zabiri,64.8,10.9
-Pablo García (2006),46.9,4.4
-Iker Luque,39.6,5.6
-Hugo Pérez Sañudo,30.6,0.3
-Unai Simón,55.2,13.3
-Yuri Berchiche,55.3,10.3
-Aymeric Laporte,55.0,11.1
-Yeray,50.1,5.8
-Dani Vivian,47.6,3.0
-Jesús Areso,38.0,4.4
-Aitor Paredes,53.6,6.7
-Johaneko Louis Jean,40.0,3.2
-Hugo Rincón,46.9,7.8
-Iñigo Ruiz de Galarreta,40.9,6.4
+Andrés Martín,39.1,4.2
+Asier Villalibre,33.9,3.0
+Iñigo Vicente,47.4,12.7
+Giorgi Guliashvili,30.8,1.0
+Juan Carlos Arana,25.7,0.7
+Yassir Zabiri,64.7,10.9
+Pablo García (2006),46.7,4.4
+Iker Luque,39.4,5.6
+Hugo Pérez Sañudo,30.4,0.3
+Unai Simón,55.4,13.3
+Yuri Berchiche,56.0,10.3
+Aymeric Laporte,55.8,11.1
+Yeray,50.6,5.8
+Dani Vivian,47.9,3.0
+Jesús Areso,38.7,4.4
+Aitor Paredes,54.2,6.7
+Johaneko Louis Jean,40.6,3.2
+Hugo Rincón,47.7,7.8
+Iñigo Ruiz de Galarreta,40.8,6.4
 Robert Navarro,48.4,7.9
-Oihan Sancet,46.8,7.6
-Beñat Prados,30.4,1.2
+Oihan Sancet,46.7,7.6
+Beñat Prados,30.3,1.2
 Mikel Jauregizar,34.5,3.4
-Beñat Gerenabarrena,37.5,8.5
+Beñat Gerenabarrena,37.4,8.5
 Peio Canales,38.3,8.1
 Alejandro Rego,29.8,0.9
-Álex Berenguer,60.5,10.2
-Iñaki Williams,52.5,10.8
-Gorka Guruzeta,27.8,2.0
-Nico Williams,51.8,8.8
-Nico Serrano,27.8,0.0
-Álvaro Djaló,24.9,0.1
-Maroan Sannadi,28.9,2.8
-Christian Imga,25.0,0.2
-Jesús Vizcay Hurtado,24.9,0.1
-Antonio Sivera,49.2,14.0
-Ville Koski,53.3,13.1
-Jonny,45.8,10.4
-Nahuel Tenaglia,54.0,13.5
-Nicolás Valentini,42.8,6.3
-Ángel Pérez,47.1,10.2
-Youssef Lekhedim,39.2,4.4
-Xanet Oláiz,40.4,0.2
-Pablo Ibáñez (1998),41.7,12.4
-Denis Suárez,42.3,7.0
+Álex Berenguer,60.3,10.2
+Iñaki Williams,52.3,10.8
+Gorka Guruzeta,27.4,2.0
+Nico Williams,51.6,8.8
+Nico Serrano,27.5,0.0
+Álvaro Djaló,24.5,0.1
+Maroan Sannadi,28.6,2.8
+Christian Imga,24.6,0.2
+Jesús Vizcay Hurtado,24.5,0.1
+Antonio Sivera,49.4,14.0
+Ville Koski,54.0,13.1
+Jonny,46.5,10.4
+Nahuel Tenaglia,54.7,13.5
+Nicolás Valentini,43.3,6.3
+Ángel Pérez,47.9,10.2
+Youssef Lekhedim,39.7,4.4
+Xanet Oláiz,40.6,0.2
+Pablo Ibáñez (1998),41.6,12.4
+Denis Suárez,42.2,7.0
 Carles Aleñá,42.4,2.5
-Carlos Protesoni,32.1,2.7
-Ander Guevara,31.2,3.5
+Carlos Protesoni,32.0,2.7
+Ander Guevara,31.1,3.5
 Antonio Blanco,41.5,11.4
 Selu Diallo,29.9,0.3
-Mikel Rodriguez,45.2,1.7
-Miguel Rodríguez,30.7,0.1
-Toni Martínez,37.8,8.7
-Mariano Díaz,61.1,6.3
-Lucas Boyé,53.8,10.9
-Hugo Novoa,45.1,1.1
-Abde Rebbach,34.8,11.2
-Aitor Mañas,38.2,1.9
-Odisseas Vlachodimos,48.2,13.0
-Gabriel Suazo,50.0,13.0
-José Ángel Carmona,25.5,0.9
-Juan Iglesias,51.2,12.8
-Arouna Sangante,35.8,4.0
-Andrés Castrín,51.5,10.5
-Enrique Salas,57.1,11.0
-Julio Díaz,23.6,1.2
-Jon Guridi,40.3,4.6
-Giorgi Kochorashvili,40.5,3.4
-Rubén Vargas,34.9,2.7
-Youssouf Fofana,54.0,8.9
-Lucien Agoumé,40.0,12.7
-Manu Bueno,45.5,1.6
-Nico Guillén,30.5,1.0
-Chidera Ejuke,37.2,5.3
-Alfonso González,30.1,0.7
-Felix Correia,47.3,7.4
-Robbie Ure,43.4,6.7
-Lucas Stassin,42.0,6.0
-Peque,39.1,2.5
-Isaac Romero,51.3,4.7
-Miguel Sierra,41.1,6.3
-Péter Gulácsi,44.9,9.0
-Luiz Júnior,19.2,4.0
-Juan Foyth,39.9,5.3
-Alex Freeman,44.3,7.9
-Logan Costa,33.6,2.9
-Carlos Romero,37.5,6.7
-Sergi Cardona,38.7,6.0
-Santiago Mouriño,40.0,6.5
-Renato Veiga,51.1,12.0
-Pau Navarro,36.5,5.8
-Santi Comesaña,35.2,7.6
-Pape Gueye,49.1,10.0
-Alberto Moleiro,64.4,8.9
-Nathan Saliba,33.4,4.0
-Carlos Macià,32.7,4.4
-Gerard Moreno,41.6,4.8
-Ayoze Pérez,46.4,7.4
-Nicolas Pépé,44.4,5.8
-Tajon Buchanan,41.2,7.9
+Mikel Rodriguez,45.1,1.7
+Miguel Rodríguez,30.4,0.1
+Toni Martínez,37.5,8.7
+Mariano Díaz,61.0,6.3
+Lucas Boyé,53.7,10.9
+Hugo Novoa,44.9,1.1
+Abde Rebbach,34.5,11.2
+Aitor Mañas,38.0,1.9
+Péter Gulácsi,45.2,9.0
+Luiz Júnior,19.5,4.0
+Juan Foyth,40.5,5.3
+Alex Freeman,44.7,7.9
+Logan Costa,34.1,2.9
+Carlos Romero,38.2,6.7
+Sergi Cardona,39.4,6.0
+Santiago Mouriño,40.6,6.5
+Renato Veiga,51.9,12.0
+Pau Navarro,37.2,5.8
+Santi Comesaña,35.6,7.6
+Pape Gueye,49.3,10.0
+Alberto Moleiro,64.8,8.9
+Nathan Saliba,33.7,4.0
+Carlos Macià,33.1,4.4
+Gerard Moreno,41.8,4.8
+Ayoze Pérez,46.7,7.4
+Nicolas Pépé,44.7,5.8
+Tajon Buchanan,41.5,7.9
 Tani Oluwaseyi,37.4,3.3
-Georges Mikautadze,47.8,8.3
-Ilias Akhomach,39.5,4.3
-Nizar El Jmili Ben Hamou,30.6,0.1
-Marko Dmitrovic,39.3,7.0
+Georges Mikautadze,48.1,8.3
+Ilias Akhomach,39.6,4.3
+Nizar El Jmili Ben Hamou,30.4,0.1
+Aitor Fernández,29.9,6.0
+Sergio Herrera,35.7,7.0
+Diego Rico,24.0,2.1
+Valentin Rosier,35.2,5.0
+Alejandro Catena,49.7,12.0
+Abel Bretones,40.6,10.9
+Jorge Herrando,31.5,2.1
+Enzo Boyomo,39.7,7.2
+Rockson Yeboah,33.1,2.3
+Iñigo Arguibide,31.7,7.4
+Unai Santos,31.3,2.3
+Lucas Torró,32.9,5.8
+Rubén García,42.6,8.6
+Jon Moncayola,36.0,10.8
+Aimar Oroz,30.5,2.4
+Iker Muñoz,34.0,7.5
+Asier Osambela,38.6,4.9
+Mauro Echegoyen,35.3,0.3
+Moi Gómez,37.5,8.0
+Ante Budimir,61.0,11.3
+Enrique Barja,35.9,3.6
+Romain Del Castillo,24.6,0.4
+Raúl García (2000),38.9,5.4
+Raúl Moro,30.8,4.2
+Jonathan Dubasin,31.6,5.5
+Marko Dmitrovic,39.5,7.0
 Ángel Fortuño,54.5,6.0
-Leandro Cabrera,54.3,10.0
-Unai Núñez,42.7,5.1
-Vanja Drkusic,41.6,4.0
-Omar El Hilali,49.7,11.8
-Clemens Riedel,44.7,7.0
-Quilindschy Hartman,37.7,5.5
-José Ángel López,24.6,1.3
-Roger Hinojo,42.7,8.4
+Leandro Cabrera,54.8,10.0
+Unai Núñez,43.1,5.1
+Vanja Drkusic,42.1,4.0
+Omar El Hilali,50.4,11.8
+Clemens Riedel,45.2,7.0
+Quilindschy Hartman,38.3,5.5
+José Ángel López,25.2,1.3
+Roger Hinojo,43.3,8.4
 Pere Milla,30.5,2.4
-Edu Expósito,44.0,10.8
-Pol Lozano,33.4,5.7
+Edu Expósito,43.9,10.8
+Pol Lozano,33.3,5.7
 Urko Gonzalez,31.6,5.3
-Cala (2000),40.3,6.3
+Cala (2000),40.2,6.3
 Gabriel Moscardo,31.1,2.5
 Javi Hernandez,58.9,10.1
-Rafael Bauza,39.8,2.6
-Javier Puado,29.1,0.4
-Tyrhys Dolan,38.4,7.1
-Jofre Carreras,27.9,0.2
-Bryan Zaragoza,40.2,5.1
-Roberto Fernández (2002),54.6,12.6
-Marcos Fernández,46.4,2.7
-Jan Peries Duran,24.9,0.1
-Alejandro Santiago,28.7,2.8
-Leo Román,43.7,13.0
-Ximo Navarro,39.6,7.8
-José María Giménez,47.4,9.2
-Angeliño,29.7,0.8
-Miguel Loureiro,48.1,6.2
-Giacomo Quagliata,41.4,11.7
-Adrià Altimira,31.4,6.3
-Lucas Noubi,42.7,6.0
-Bright Ede,37.7,5.1
-Riki Rodríguez,37.5,4.6
-Mario Soriano Carreno,55.8,11.1
-Diego Villares,40.1,4.0
-Marc Casadó,30.3,2.5
-Lorenzo Amatucci,39.7,9.6
-Jonathan Asp Jensen,36.1,3.1
-Pierre-Emerick Aubameyang,57.7,8.0
-Adama Traoré,30.5,3.5
-Zakaria Eddahchouri,49.1,0.8
-Yeremay Hernández,40.1,6.9
-Luismi Cruz,44.7,8.1
+Rafael Bauza,39.7,2.6
+Javier Puado,28.8,0.4
+Tyrhys Dolan,38.1,7.1
+Jofre Carreras,27.6,0.2
+Bryan Zaragoza,39.9,5.1
+Roberto Fernández (2002),54.3,12.6
+Marcos Fernández,46.3,2.7
+Jan Peries Duran,24.5,0.1
+Alejandro Santiago,28.4,2.8
+Leo Román,43.1,13.0
+Ximo Navarro,36.9,7.8
+José María Giménez,44.5,9.2
+Angeliño,28.4,0.8
+Miguel Loureiro,45.6,6.2
+Giacomo Quagliata,39.0,11.7
+Adrià Altimira,29.2,6.3
+Lucas Noubi,40.3,6.0
+Bright Ede,35.6,5.1
+Riki Rodríguez,36.8,4.6
+Mario Soriano Carreno,54.4,11.1
+Diego Villares,39.5,4.0
+Marc Casadó,29.9,2.5
+Lorenzo Amatucci,38.4,9.6
+Jonathan Asp Jensen,35.6,3.1
+Pierre-Emerick Aubameyang,56.4,8.0
+Adama Traoré,29.8,3.5
+Zakaria Eddahchouri,48.9,0.8
+Yeremay Hernández,38.8,6.9
+Luismi Cruz,43.3,8.1
 Kevin Sanchez,30.9,0.2
-David Mella,29.5,4.2
-Bil Nsongo,41.0,9.7
-Daniel Cárdenas,23.8,2.3
-Augusto Batalla,26.4,1.7
-Emil Audero,45.7,9.3
-Florian Lejeune,51.5,13.3
-Iván Balliu,29.7,4.1
-Mujaid Sadick,38.0,6.8
-Adrià Pedrosa,41.6,9.3
-Andrei Ratiu,43.9,10.0
-Jozhua Vertrouwd,25.4,2.1
-Pelayo Fernández,26.4,0.7
-Álvaro García,55.3,9.5
+David Mella,28.5,4.2
+Bil Nsongo,39.5,9.7
+Daniel Cárdenas,24.0,2.3
+Augusto Batalla,26.6,1.7
+Emil Audero,45.9,9.3
+Florian Lejeune,52.1,13.3
+Iván Balliu,30.3,4.1
+Mujaid Sadick,38.6,6.8
+Adrià Pedrosa,42.4,9.3
+Andrei Ratiu,44.6,10.0
+Jozhua Vertrouwd,26.0,2.1
+Pelayo Fernández,26.9,0.7
+Álvaro García,55.2,9.5
 Unai López,54.1,12.0
-Pedro Díaz,37.2,7.4
+Pedro Díaz,37.1,7.4
 Isi Palazón,39.0,3.9
-Óscar Valentín,34.5,5.2
-Randy Nteka,32.3,2.7
+Óscar Valentín,34.4,5.2
+Randy Nteka,32.2,2.7
 Pathé Ciss,38.6,12.3
-Gnangoro Bouare Samake,41.0,3.7
-Jorge de Frutos,47.7,9.6
-Giorgi Tsitaishvili,32.3,5.5
-Sergio Camello,60.3,10.4
-Alexandre Alemão,29.6,2.3
-Fran Pérez,26.0,1.7
-Rayane Belaid,24.9,0.3
-Aitor Fernández,30.4,6.0
-Sergio Herrera,36.5,7.0
-Diego Rico,23.6,2.1
-Valentin Rosier,35.1,5.0
-Alejandro Catena,49.8,12.0
-Abel Bretones,41.3,10.9
-Jorge Herrando,31.3,2.1
-Enzo Boyomo,40.2,7.2
-Rockson Yeboah,32.9,2.3
-Iñigo Arguibide,32.0,7.4
-Unai Santos,31.1,2.3
-Lucas Torró,33.3,5.8
-Rubén García,43.3,8.6
-Jon Moncayola,36.8,10.8
-Aimar Oroz,30.6,2.4
-Iker Muñoz,34.6,7.5
-Asier Osambela,39.0,4.9
-Mauro Echegoyen,35.4,0.3
-Moi Gómez,38.5,8.0
-Ante Budimir,61.7,11.3
-Enrique Barja,36.4,3.6
-Romain Del Castillo,25.0,0.4
-Raúl García (2000),39.5,5.4
-Raúl Moro,31.3,4.2
-Jonathan Dubasin,32.2,5.5
-Andrei Radu,55.1,13.0
-Abdoulaye Faye,48.7,0.5
-Marcos Alonso,53.2,8.7
-Carl Starfelt,49.0,2.4
-Javi Galán,38.8,6.4
-Sebastián Cáceres,44.2,4.5
-Sergio Carreira,43.8,8.8
-Javi Rueda,43.1,8.1
-Álvaro Núñez,39.1,3.9
-Javi Rodríguez,49.6,7.1
-Yoel Lago,56.1,11.5
-Hugo Álvarez,43.1,7.4
-Aleix Febas,30.9,5.4
-Ilaix Moriba,41.1,11.0
-Miguel Román,49.5,6.4
-Andrés Antañón,30.8,1.6
-Hugo Burcio,31.7,2.2
-Iago Aspas,41.8,4.2
-Pablo Durán,45.0,6.5
-Borja Iglesias,28.1,0.9
-Ferran Jutglà,38.4,7.6
-Couhaib Driouech,29.4,3.0
-Williot Swedberg,35.4,5.7
-Hugo González,50.4,3.9
-Jones El-Abdellaoui,27.2,1.7
-Mathew Ryan,42.8,14.0
-Aïssa Mandi,43.7,11.7
-Jeremy Toljan,31.2,7.0
-Víctor García,24.2,5.2
-Adrián de la Fuente,47.2,10.5
-Manu Sánchez,40.2,10.4
-Axel Tape,16.3,0.3
-Ifeanyi Ndukwe,41.2,6.0
-Nacho Pérez,38.8,8.7
-Marc Santos Gavilán,33.7,1.9
+Gnangoro Bouare Samake,40.9,3.7
+Jorge de Frutos,47.4,9.6
+Giorgi Tsitaishvili,32.0,5.5
+Sergio Camello,60.2,10.4
+Alexandre Alemão,29.4,2.3
+Fran Pérez,25.6,1.7
+Rayane Belaid,24.5,0.3
+Andrei Radu,54.0,13.0
+Abdoulaye Faye,48.2,0.5
+Marcos Alonso,51.1,8.7
+Carl Starfelt,48.0,2.4
+Javi Galán,37.4,6.4
+Sebastián Cáceres,43.0,4.5
+Sergio Carreira,41.9,8.8
+Javi Rueda,41.3,8.1
+Álvaro Núñez,38.0,3.9
+Javi Rodríguez,47.8,7.1
+Yoel Lago,54.2,11.5
+Hugo Álvarez,42.0,7.4
+Aleix Febas,30.2,5.4
+Ilaix Moriba,39.8,11.0
+Miguel Román,48.7,6.4
+Andrés Antañón,30.6,1.6
+Hugo Burcio,31.5,2.2
+Iago Aspas,41.1,4.2
+Pablo Durán,44.1,6.5
+Borja Iglesias,27.7,0.9
+Ferran Jutglà,37.0,7.6
+Couhaib Driouech,28.8,3.0
+Williot Swedberg,34.5,5.7
+Hugo González,49.9,3.9
+Jones El-Abdellaoui,26.7,1.7
+Stole Dimitrievski,49.2,13.0
+José Gayà,38.3,8.8
+Jesús Vázquez,32.2,4.0
+Pablo Maffeo,38.7,8.9
+Mouctar Diakhaby,40.0,3.9
+Justin de Haas,40.9,5.6
+Copete,37.9,0.8
+Arnau Martínez,33.3,5.3
+César Tárrega,50.0,8.7
+Iker Córdoba,42.6,1.1
+Javier Guerra,44.0,11.8
+Guido Rodríguez,33.7,9.1
+Pepelu,42.3,12.3
+Aliou Dieng,30.3,2.7
+Filip Ugrinic,33.5,7.2
+Harvey Elliott,33.0,1.7
+Ryunosuke Sato,29.4,3.3
+Aaron Mayol,39.1,3.9
+Umar Sadiq,42.1,3.7
+Arnaut Danjuma,36.7,10.3
+Dani Raba,36.1,2.9
+Luis Rioja,34.2,5.1
+Hugo Duro,33.0,4.7
+David Otorbi,36.1,3.8
+Aimar Blázquez,30.1,0.4
+Mathew Ryan,43.0,14.0
+Aïssa Mandi,44.4,11.7
+Jeremy Toljan,31.9,7.0
+Víctor García,24.9,5.2
+Adrián de la Fuente,47.9,10.5
+Manu Sánchez,40.9,10.4
+Axel Tape,16.8,0.3
+Ifeanyi Ndukwe,41.6,6.0
+Nacho Pérez,39.5,8.7
+Marc Santos Gavilán,34.1,1.9
 Roger Brugué,55.6,11.4
 Orio Rey,35.8,9.1
 Jon Ander Olasagasti,46.9,12.8
 Hugo Sotelo,28.3,1.6
 Enzo Bardeli,41.2,5.4
 Dani Requena,44.5,8.1
-Iván Romero,43.7,10.9
-Thiago Fernández,34.3,9.8
-Petar Ratkov,31.4,3.2
-Etta Eyong,41.3,2.8
-Paco Cortés,27.7,0.9
-Yanis Kasonga Musuayi,25.4,1.4
-Stole Dimitrievski,49.6,13.0
-José Gayà,38.9,8.8
-Jesús Vázquez,32.2,4.0
-Pablo Maffeo,39.4,8.9
-Mouctar Diakhaby,40.1,3.9
-Justin de Haas,41.1,5.6
-Copete,37.8,0.8
-Arnau Martínez,33.4,5.3
-César Tárrega,50.8,8.7
-Iker Córdoba,42.6,1.1
-Javier Guerra,44.1,11.8
-Guido Rodríguez,34.3,9.1
-Pepelu,42.4,12.3
-Aliou Dieng,30.4,2.7
-Filip Ugrinic,34.0,7.2
-Harvey Elliott,33.1,1.7
-Ryunosuke Sato,29.6,3.3
-Aaron Mayol,39.2,3.9
-Umar Sadiq,42.4,3.7
-Arnaut Danjuma,37.7,10.3
-Dani Raba,36.5,2.9
-Luis Rioja,34.7,5.1
-Hugo Duro,33.5,4.7
-David Otorbi,36.5,3.8
-Aimar Blázquez,30.3,0.4
-David Soria,43.3,13.0
-Kiko Femenía,24.9,4.2
-Dani Carvajal,26.5,3.9
-Johan Mojica,36.8,10.0
-Djené,40.4,10.9
-Abdel Abqar,27.6,2.2
-Zaid Romero,38.4,7.2
-Saba Sazonov,32.9,1.7
-Andrés García,38.0,9.8
-Sebastián Boselli,39.3,3.7
-Jean Ives Valou,35.1,3.2
-Davinchi,25.3,2.1
+Iván Romero,43.5,10.9
+Thiago Fernandez,34.0,9.8
+Petar Ratkov,31.1,3.2
+Etta Eyong,41.1,2.8
+Paco Cortés,27.4,0.9
+Yanis Kasonga Musuayi,25.0,1.4
+David Soria,43.5,13.0
+Kiko Femenía,25.6,4.2
+Dani Carvajal,27.1,3.9
+Johan Mojica,37.6,10.0
+Djené,41.1,10.9
+Abdel Abqar,28.1,2.2
+Zaid Romero,39.0,7.2
+Saba Sazonov,33.3,1.7
+Andrés García,38.8,9.8
+Sebastián Boselli,39.6,3.7
+Jean Ives Valou,35.5,3.2
+Davinchi,25.8,2.1
 Nemanja Gudelj,33.4,9.2
 Orel Mangala,38.7,8.6
 Francho Serrano,37.0,7.2
@@ -427,59 +427,59 @@ Ramón Terrats,42.0,10.0
 Mario Martín,29.4,6.9
 Alberto Risco,28.4,0.7
 Óscar López,26.8,0.1
-Enes Ünal,43.9,10.0
-Borja Mayoral,25.0,0.6
-Martín Satriano,53.2,10.8
-Ivan Azón,41.1,5.5
-Joselu Pérez,24.8,0.1
-Matías Dituro,39.8,14.0
-Pedro Bigas,27.8,2.3
-Víctor Chust,48.0,14.0
-Rubén Sánchez (2001),32.9,3.3
-Roy Revivo,40.6,9.7
-Buba Sangaré,41.3,10.7
-Matia Barzic,35.4,0.2
+Enes Ünal,43.6,10.0
+Borja Mayoral,24.6,0.6
+Martín Satriano,53.0,10.8
+Ivan Azón,40.9,5.5
+Joselu Pérez,24.4,0.1
+Matías Dituro,40.0,14.0
+Pedro Bigas,28.2,2.3
+Víctor Chust,48.8,14.0
+Rubén Sánchez (2001),33.5,3.3
+Roy Revivo,41.4,9.7
+Buba Sangaré,42.0,10.7
+Matia Barzic,35.6,0.2
 Thomas Lemar,37.1,5.1
 Josan,53.4,0.4
 Gonzalo Villar,38.7,11.2
-Marc Aguado,36.2,4.2
+Marc Aguado,36.1,4.2
 Federico Redondo,37.2,9.2
 Facundo Buonanotte,44.1,3.9
 Martim Neto,37.5,4.4
 Javier Morcillo,33.8,10.3
-Ezequiel Ponce,28.1,1.4
-Grady Diangana,35.0,1.0
-José Antonio Morente,37.4,6.1
-Germán Valera,39.2,12.9
-Fer Niño,47.0,10.7
-Lucas Cepeda,37.1,7.5
-Abiel Osorio,32.5,4.4
-Ali Houary,28.9,2.8
-Álvaro Padilla Escribá,24.8,0.1
-Alfonso Herrero,34.0,14.0
-José Salinas,26.2,6.4
-Einar Galilea,32.4,8.0
-Fernando Calero,27.7,3.7
-Juan Berrocal,34.2,1.2
-Álex Pastor,26.8,1.5
-Ángel Recio,36.5,12.0
-Carlos Puga,30.5,7.9
-Diego Murillo,33.7,2.0
-Rafa Garrido,33.1,10.5
-Adam Aznou,20.7,3.3
+Ezequiel Ponce,27.8,1.4
+Grady Diangana,34.9,1.0
+José Antonio Morente,37.2,6.1
+Germán Valera,38.9,12.9
+Fer Niño,46.8,10.7
+Lucas Cepeda,36.9,7.5
+Abiel Osorio,32.2,4.4
+Ali Houary,28.6,2.8
+Álvaro Padilla Escribá,24.4,0.1
+Alfonso Herrero,34.2,14.0
+José Salinas,26.8,6.4
+Einar Galilea,33.0,8.0
+Fernando Calero,28.1,3.7
+Juan Berrocal,34.4,1.2
+Álex Pastor,27.1,1.5
+Ángel Recio,37.2,12.0
+Carlos Puga,31.1,7.9
+Diego Murillo,33.9,2.0
+Rafa Garrido,33.8,10.5
+Adam Aznou,21.2,3.3
 Juan Cruz (2000),35.5,2.9
 Pablo Martínez,46.2,6.8
-Jens Cajuste,52.0,1.0
+Jens Cajuste,51.9,1.0
 Ramón Enríquez,34.2,4.8
 Carlos Dotor,40.3,10.0
-Daniel Lorenzo,30.9,9.6
+Daniel Lorenzo,31.0,9.6
 Rafa Rodríguez,31.1,3.9
 Izan Merino,27.7,6.1
-Joaquín Muñoz,25.8,6.9
-Eneko Jauregui,28.1,0.7
-David Larrubia,32.8,12.5
-Julen Lobete,24.8,0.1
-Haitam Abaida,31.0,0.5
+Joaquín Muñoz,25.5,6.9
+Eneko Jauregui,27.8,0.7
+David Larrubia,32.6,12.5
+Julen Lobete,24.4,0.1
+Haitam Abaida,30.8,0.5
 Adrián Niño,56.9,7.1
-Chupete,31.5,10.4
-Juani,24.7,0.1
+Chupete,31.3,10.4
+Juani,24.3,0.1
