@@ -15,20 +15,20 @@ Alex Scott,52.0,7.0
 Alex Tóth,25.1,0.2
 Alexander Isak,64.5,11.9
 Alexis Mac Allister,49.6,11.2
-Alisson Becker,55.9,14.0
+Alisson Becker,56.0,14.0
 Allan,39.7,0.5
 Alysson,49.3,6.4
 Amad Diallo,32.3,5.2
 Amar Dedic,39.8,8.8
 Amine Adli,54.6,1.1
 Anan Khalaili,38.5,9.7
-Andrew Robertson,60.6,9.7
+Andrew Robertson,60.8,9.7
 Andrey Santos,26.4,4.8
 Anthony Elanga,44.8,7.0
 Antoine Semenyo,55.2,7.2
 Anton Stach,44.7,8.6
 Antonee Robinson,43.4,11.3
-Antonín Kinský,53.6,14.0
+Antonín Kinský,53.5,14.0
 António Silva,58.6,14.0
 Archie Gray,40.1,9.9
 Arnaud Kalimuendo,17.6,0.7
@@ -95,15 +95,15 @@ Dan Ndoye,42.9,8.2
 Dango Ouattara,56.0,8.6
 Daniel Ballard,31.1,5.0
 Daniel James,33.1,1.8
-Daniel Jebbison,29.8,0.3
+Daniel Jebbison,29.7,0.3
 Daniel Muñoz Mejía,45.7,11.0
 Danny Welbeck,24.7,3.0
 Dara O'Shea,34.5,14.0
 Darnell Furlong,15.6,1.2
-Darío Osorio,41.6,1.8
+Darío Osorio,41.7,1.8
 David Affengruber,40.9,11.0
 David Brooks,35.5,1.6
-David Raya Martín,63.7,13.8
+David Raya Martín,63.6,13.8
 Dayann Méthalie,20.8,1.2
 Dean Henderson,26.2,9.0
 Declan Rice,61.8,11.5
@@ -113,10 +113,10 @@ Diego Gómez,56.5,13.1
 Diogo Dalot,29.8,11.1
 Djiamgone Jocelin Ta Bi,24.9,0.3
 Dominic Calvert-Lewin,56.5,13.4
-Dominic Solanke-Mitchell,41.6,8.1
+Dominic Solanke-Mitchell,41.7,8.1
 Dominik Szoboszlai,61.3,10.3
 Dwight McNeil,26.3,6.0
-Eberechi Eze,52.0,5.7
+Eberechi Eze,52.1,5.7
 Eddie Nketiah,37.2,3.5
 El Hadji Malick Diouf,33.8,2.6
 Elliot Anderson,49.6,12.6
@@ -137,7 +137,7 @@ Ethan Pinnock,42.3,12.1
 Evanilson,61.1,13.1
 Evann Guessand,29.2,1.6
 Exequiel Palacios,32.2,9.6
-Ezri Konsa Ngoyo,60.5,11.1
+Ezri Konsa Ngoyo,60.7,11.1
 Fabian Schär,38.5,2.3
 Federico Chiesa,21.5,0.0
 Femi Azeez,21.9,0.1
@@ -147,7 +147,7 @@ Florian Wirtz,72.5,12.7
 Frank Onyeka,28.6,5.3
 Fábio Carvalho,54.7,0.2
 Gabriel Gudmundsson,48.7,9.9
-Gabriel Magalhães,69.9,14.0
+Gabriel Magalhães,70.0,14.0
 George Hemmings,28.9,3.5
 Georginio Rutter,40.5,4.6
 Geovany Quenda,30.4,1.5
@@ -190,15 +190,15 @@ Jake O'Brien,40.0,5.4
 James Garner,38.6,12.6
 James Hill,58.5,14.0
 James Justin,57.0,13.1
-James Maddison,52.1,4.4
+James Maddison,51.7,4.4
 James McAtee,38.6,11.1
 James McConnell,21.4,0.0
 James Tarkowski,52.0,10.4
 James Trafford,55.0,14.0
 Jan Paul van Hecke,66.2,13.5
 Jannik Schuster,46.5,3.3
-Jaouen Hadjam,44.1,0.9
-Jarrad Branthwaite,54.8,12.9
+Jaouen Hadjam,44.0,0.9
+Jarrad Branthwaite,54.7,12.9
 Jay Dasilva,40.9,11.4
 Jaydee Canvot,26.7,10.2
 Jayden Bogle,65.6,11.9
@@ -234,7 +234,7 @@ Jules Ahoka,26.5,5.2
 Julio Enciso,48.9,12.9
 Julio Soler Barreto,30.8,0.1
 Junior Kroupi,46.1,2.4
-Jurriën Timber,53.7,7.0
+Jurriën Timber,53.8,7.0
 Justin Kluivert,56.4,7.8
 Jérémy Doku,58.5,7.3
 Jørgen Strand Larsen,35.8,7.9
@@ -252,7 +252,7 @@ Kiernan Dewsbury-Hall,57.1,13.7
 Kjell Scherpen,23.0,4.0
 Kobbie Mainoo,33.2,9.2
 Konstantinos Tzolakis,60.8,14.0
-Kostas Tsimikas,35.3,1.5
+Kostas Tsimikas,35.2,1.5
 Kristoffer Ajer,55.5,14.0
 Lamare Bogarde,24.0,0.2
 Leif Davis,37.9,13.9
@@ -270,7 +270,7 @@ Liam Millar,49.9,0.6
 Lisandro Martínez,25.6,8.8
 Loum Tchaouna,33.0,2.4
 Luca Netz,27.1,1.1
-Luca Williams-Barnett,50.8,3.0
+Luca Williams-Barnett,50.4,3.0
 Lucas Bergvall,36.1,2.6
 Lucas Gourna-Douath,35.0,4.8
 Lucas Herrington,32.5,4.9
@@ -311,7 +311,7 @@ Matt Targett,19.4,0.1
 Matteo Ruggeri,30.6,1.8
 Matthijs de Ligt,21.2,2.8
 Matty Cash,42.1,9.0
-Matz Sels,42.9,14.0
+Matz Sels,42.8,14.0
 Max Dowman,30.0,0.5
 Maxence Lacroix,42.3,7.0
 Maxim De Cuyper,72.4,12.6
@@ -336,7 +336,7 @@ Morgan Rogers,57.0,13.8
 Murillo,50.3,14.0
 Mykhailo Mudryk,22.9,0.2
 Myles Lewis-Skelly,40.0,5.6
-Nathan Collins,44.7,2.7
+Nathan Collins,44.6,2.7
 Neco Williams,50.3,13.5
 Nick Woltemade,29.3,0.2
 Nico Elvedi,50.6,11.4
@@ -349,10 +349,10 @@ Nilson Angulo,34.6,6.6
 Noah Okafor,50.3,8.2
 Noah Sadiki,30.1,13.3
 Nobel Mendy,49.2,9.8
-Noni Madueke,60.2,8.3
+Noni Madueke,60.1,8.3
 Nordi Mukiele,46.6,11.6
 Noussair Mazraoui,31.0,3.0
-Ola Aina,38.2,4.9
+Ola Aina,38.1,4.9
 Oli McBurnie,51.3,12.8
 Olivier Boscagli,61.0,9.9
 Omar Alderete,19.5,2.3
@@ -369,12 +369,12 @@ Pedro Neto,56.7,11.4
 Pedro Porro Sauceda,53.1,6.2
 Pep Chavarría,38.0,8.1
 Phil Foden,59.3,5.4
-Piero Hincapié,34.3,2.6
+Piero Hincapié,34.7,2.6
 Promise David,31.8,0.3
 Quinten Timber,32.0,6.6
 Rayan,47.5,13.1
 Rayan Cherki,69.8,6.6
-Reece James,34.7,3.2
+Reece James,34.6,3.2
 Regan Slater,42.9,13.4
 Reinildo Mandava,40.4,12.8
 Riccardo Calafiori,68.8,10.7
@@ -382,14 +382,14 @@ Richarlison,18.0,0.7
 Rico Henry,25.0,0.0
 Rico Lewis,32.5,1.1
 Rio Ngumoha,53.5,4.5
-Robert Lynch Sánchez,23.6,1.0
+Robert Lynch Sánchez,23.5,1.0
 Robin Roefs,43.3,14.0
 Robinio Vaz,18.4,0.6
 Rodrigo Bentancur,34.2,6.5
 Rodrigo Muniz,49.8,4.8
 Romaine Mundle,47.9,0.0
 Roméo Lavia,40.5,8.9
-Ronald Araujo,60.1,10.3
+Ronald Araujo,60.0,10.3
 Ross Barkley,36.3,4.7
 Ryan Christie,42.3,6.5
 Ryan Giles,45.5,9.6
@@ -399,16 +399,16 @@ Ryan Sessegnon,35.0,4.5
 Ryan Yates,33.6,3.4
 Rúben Dias,54.6,12.0
 Sander Berge,36.5,12.2
-Sandro Tonali,43.2,12.7
+Sandro Tonali,43.0,12.7
 Saša Lukić,32.7,9.2
 Sean Longstaff,49.0,4.5
 Sean Steur,31.2,4.1
 Semi Ajayi,51.3,13.5
-Senne Lammens,27.4,14.0
+Senne Lammens,27.5,14.0
 Sepp van den Berg,43.1,7.5
 Shea Charles,37.7,12.0
 Shea Lacey,41.1,0.7
-Sidiki Cherif,28.3,4.1
+Sidiki Cherif,28.2,4.1
 Sindre Walle Egeli,32.0,0.2
 Sorba Thomas,42.4,6.1
 Stephen Mfuni,46.2,7.4
@@ -427,7 +427,7 @@ Tim Iroegbunam,36.5,4.5
 Timothy Castagne,49.2,9.1
 Tino Livramento,33.8,2.0
 Tom Cairney,35.1,1.0
-Tosin Adarabioyo,36.9,0.8
+Tosin Adarabioyo,36.8,0.8
 Trai Hume,44.9,11.1
 Trey Nyoni,36.6,4.0
 Tyler Adams,37.3,11.5
@@ -456,7 +456,7 @@ Yankuba Minteh,30.0,0.8
 Yann Gboho,38.0,4.0
 Yasin Ayari,52.0,11.1
 Yehor Yarmoliuk,40.1,5.6
-Yoane Wissa,37.9,8.5
+Yoane Wissa,37.8,8.5
 Youri Tielemans,38.7,10.7
 Yéremy Pino Santos,49.0,10.1
 Zadok Yohanna,26.1,0.1
