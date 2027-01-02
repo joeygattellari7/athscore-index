@@ -1,11 +1,11 @@
 athlete,perf,games
 Mark Flekken,57.2,14.0
-Lucas Vázquez,27.8,1.4
-Facundo Medina,56.5,10.0
+Lucas Vázquez,27.6,1.4
+Facundo Medina,56.4,10.0
 Edmond Tapsoba,62.9,13.9
 Miguel Gutiérrez,61.3,13.8
 Jarell Quansah,58.1,12.7
-Loïc Badé,50.0,4.0
+Loïc Badé,49.8,4.0
 Tim Oermann,44.2,0.1
 Guela Doué,47.8,0.5
 Jonas Hofmann,47.6,1.3
@@ -24,12 +24,12 @@ Afonso Moreira,56.7,11.9
 Christian Kofane,49.9,3.5
 Mio Backhaus,58.5,14.0
 Matthias Ginter,66.1,14.0
-Lukas Kübler,50.1,5.4
+Lukas Kübler,50.0,5.4
 Christian Günter,30.4,0.1
 Philipp Lienhart,64.9,13.6
-Philipp Treu,57.1,11.5
-Max Rosenfelder,46.2,1.0
-Jordy Makengo,56.1,11.0
+Philipp Treu,57.0,11.5
+Max Rosenfelder,46.0,1.0
+Jordy Makengo,56.0,11.0
 Berkay Yilmaz,31.6,0.1
 Vincenzo Grifo,60.5,3.6
 Maximilian Eggestein,53.1,14.0
@@ -45,13 +45,13 @@ Derry Scherhant,54.9,9.5
 Cyriaque Irié,43.2,2.6
 Alexander Meyer (1991),45.9,2.0
 Gregor Kobel,69.2,12.0
-Ramy Bensebaini,54.5,3.9
+Ramy Bensebaini,54.4,3.9
 Waldemar Anton,71.7,11.5
 Julian Ryerson,51.4,9.1
 Nico Schlotterbeck,68.6,11.9
-Daniel Svensson,62.2,10.8
-Kouakou Gadou,66.0,11.9
-Filippo Mané,48.5,1.7
+Daniel Svensson,62.1,10.8
+Kouakou Gadou,65.9,11.9
+Filippo Mané,48.2,1.7
 Kauã Prates,43.1,0.1
 Luca Reggiani,46.9,0.3
 Jan-Luca Riedl,46.2,0.1
@@ -71,14 +71,14 @@ Samuele Inácio,20.9,0.1
 Manuel Neuer,46.3,4.5
 Sven Ulreich,43.3,2.0
 Jonas Urbig,52.4,7.5
-Hiroki Ito,33.3,1.0
-Nathaniel Brown,51.4,9.7
-Kim Min-Jae,51.5,7.5
-Jonathan Tah,54.2,9.1
+Hiroki Ito,33.1,1.0
+Nathaniel Brown,51.3,9.7
+Kim Min-Jae,51.4,7.5
+Jonathan Tah,54.1,9.1
 Dayot Upamecano,63.6,11.3
-Alphonso Davies,49.9,6.9
+Alphonso Davies,49.7,6.9
 Josip Stanisic,50.0,10.1
-Sacha Boey,36.7,2.7
+Sacha Boey,36.6,2.7
 Konrad Laimer,44.8,6.8
 Joshua Kimmich,53.7,8.7
 Michael Olise,74.0,10.8
@@ -95,15 +95,15 @@ Noah Codjo-Evora,29.7,2.7
 Tim Binder,21.8,0.6
 Ørjan Nyland,36.1,2.0
 Maarten Vandevoordt,61.2,12.0
-Willi Orbán,64.5,13.8
+Willi Orbán,64.4,13.8
 Lukas Klostermann,27.1,0.7
-Benjamin Henrichs,46.4,6.8
+Benjamin Henrichs,46.3,6.8
 David Raum,57.1,12.0
-Ridle Baku,51.3,6.5
-Maxime Estève,48.5,5.0
-Castello Lukeba,53.8,8.0
-Max Finkgrafe,34.0,2.4
-Abdoul Koné,37.6,0.9
+Ridle Baku,51.1,6.5
+Maxime Estève,48.3,5.0
+Castello Lukeba,53.7,8.0
+Max Finkgrafe,33.8,2.4
+Abdoul Koné,37.4,0.9
 Christoph Baumgartner,60.6,3.7
 Nicolas Seiwald,32.9,4.7
 Rocco Reitz,49.0,5.1
@@ -120,13 +120,12 @@ Marc Guiu,21.1,0.2
 Tidiam Gomis,56.1,6.7
 Samba Konate,24.4,0.1
 Finn Dahmen,50.0,14.0
-Jeffrey Gouweleeuw,40.0,3.7
-Marius Wolf,40.1,9.3
+Marius Wolf,40.0,9.3
 Chrislain Matsima,48.9,9.7
-Seol Young-Woo,31.1,2.5
+Seol Young-Woo,30.9,2.5
 Calvin Brackelmann,48.1,9.8
-Juma Bah,43.8,6.6
-Noahkai Banks,35.3,4.0
+Juma Bah,43.7,6.6
+Noahkai Banks,35.1,4.0
 Hennes Behrens,47.5,13.1
 Alexis Claude-Maurice,56.6,5.0
 Yannik Keitel,38.1,6.5
@@ -142,14 +141,14 @@ Michael Gregoritsch,58.0,8.8
 Rodrigo Ribeiro,39.5,4.8
 Uchenna Ogundu,49.1,0.6
 Nicolas Kristof,39.7,14.0
-Jan Gyamerah,31.1,5.9
+Jan Gyamerah,31.0,5.9
 Maximilian Rohr,51.0,13.9
-Florian Le Joncour,40.8,0.7
-Nicholas Mickelson,30.6,0.9
+Florian Le Joncour,40.6,0.7
+Nicholas Mickelson,30.4,0.9
 Lasse Günther,44.1,12.8
-Luca Sirch,36.5,7.9
+Luca Sirch,36.4,7.9
 Felix Keidel,43.3,13.5
-Lukas Finn Pinckert,49.8,13.4
+Lukas Finn Pinckert,49.7,13.4
 Luca Schnellbacher,26.3,0.3
 Amara Conde,32.4,0.6
 Lukasz Poreba,37.2,14.0
@@ -167,12 +166,12 @@ Noah Atubolu,46.7,13.0
 Kauã Santos,18.6,1.0
 Timothy Chandler,21.3,0.3
 Robin Koch,54.7,10.9
-Lilian Brassier,51.0,13.0
-Nnamdi Collins,31.4,3.7
-Keita Kosugi,34.1,7.2
-Elias Baum,40.4,10.5
+Lilian Brassier,50.9,13.0
+Nnamdi Collins,31.2,3.7
+Keita Kosugi,34.0,7.2
+Elias Baum,40.3,10.5
 Otávio,34.4,0.1
-Jeremiaha Maluze,49.2,4.6
+Jeremiaha Maluze,49.0,4.6
 Mario Götze,37.1,3.7
 Ritsu Doan,39.3,10.0
 Raphael Onyedika,40.2,13.8
@@ -188,16 +187,16 @@ Younes Ebnoutalib,61.8,10.3
 Ayoube Amaimouni,28.2,1.7
 Malik Pimpong,45.7,0.4
 Oliver Baumann,41.4,14.0
-Vladimír Coufal,46.9,12.7
-Bernardo,33.4,3.7
+Vladimír Coufal,46.8,12.7
+Bernardo,33.3,3.7
 Koki Machida,51.5,11.1
-Ozan Kabak,46.9,9.0
+Ozan Kabak,46.8,9.0
 Valentin Gendrey,21.8,0.3
-Albian Hajdari,30.8,3.5
-Alexander Prass,35.9,6.6
-Robin Hranác,31.4,3.8
-Mats Rots,37.6,8.6
-Natnael Abraha,20.2,1.5
+Albian Hajdari,30.7,3.5
+Alexander Prass,35.8,6.6
+Robin Hranác,31.2,3.8
+Mats Rots,37.5,8.6
+Natnael Abraha,20.0,1.5
 Valentin Lässig,21.1,0.1
 Wouter Burger,39.9,9.2
 Patrick Wimmer,33.3,4.9
@@ -214,14 +213,14 @@ Max Moerstedt,47.3,1.6
 Jykese Fields,20.9,0.0
 Muhammed Yasin Batuhan Zor,20.9,0.0
 Karl Hein,46.2,14.0
-Mitchell Weiser,29.0,2.6
-Marco Friedl,52.0,12.8
+Mitchell Weiser,28.8,2.6
+Marco Friedl,51.9,12.8
 Amos Pieper,51.6,13.1
 Felix Agu,21.4,0.0
-Olivier Deman,42.9,11.0
-Oskar Wójcik,36.7,2.4
+Olivier Deman,42.8,11.0
+Oskar Wójcik,36.5,2.4
 Arthur,40.9,11.0
-Mick Schmetgens,37.7,5.7
+Mick Schmetgens,37.6,5.7
 Ludovit Reis,45.7,13.4
 Senne Lynen,30.9,3.4
 Youri Regeer,37.8,10.8
@@ -236,11 +235,11 @@ Salim Musah,21.3,0.5
 Paul Bright Max Erevbenagie,30.0,1.4
 Ron-Robert Zieler,35.6,2.0
 Marvin Schwäbe,49.2,12.0
-Luka Lochoshvili,48.4,11.0
-Borna Sosa,48.7,9.9
-Gideon Mensah,31.3,4.1
-Sebastian Sebulonsen,39.6,9.5
-Joel Schmied,36.9,4.9
+Luka Lochoshvili,48.3,11.0
+Borna Sosa,48.6,9.9
+Gideon Mensah,31.1,4.1
+Sebastian Sebulonsen,39.5,9.5
+Joel Schmied,36.7,4.9
 Jahmai Simpson-Pusey,52.9,14.0
 Ellyes Skhiri,43.3,3.3
 Linton Maina,46.8,10.4
@@ -261,15 +260,15 @@ Malek El Mala,53.0,0.7
 Nilas Kossi Henriksen Yacubi,20.9,0.0
 Alexander Schwolow,38.0,5.0
 Robin Zentner,34.6,9.0
-Danny da Costa,41.8,10.1
-Dominik Kohr,22.6,0.9
-Silvan Widmer,24.3,4.6
+Danny da Costa,41.7,10.1
+Dominik Kohr,22.5,0.9
+Silvan Widmer,24.1,4.6
 Stefan Posch,47.9,12.0
 Phillipp Mwene,37.7,9.7
 Anthony Caci,47.5,11.4
 Kacper Potulski,41.0,9.4
-Fabio Gruber,42.6,10.0
-Rael-Tshimbela Nakuzola,20.3,1.2
+Fabio Gruber,42.5,10.0
+Rael-Tshimbela Nakuzola,20.1,1.2
 Lee Jae-Sung,44.5,6.7
 Nadiem Amiri,45.0,13.5
 Lennard Maloney,27.3,0.5
@@ -284,16 +283,16 @@ Benedict Hollerbach,54.3,1.6
 Fabian Bredlow,29.8,5.0
 Dennis Seimen,49.3,9.0
 Maximilian Mittelstädt,54.0,10.5
-Dan-Axel Zagadou,42.5,1.0
+Dan-Axel Zagadou,42.3,1.0
 Jeff Chabot,51.2,9.6
-Josha Vagnoman,38.6,6.0
+Josha Vagnoman,38.4,6.0
 Leonidas Stergiou,39.8,0.2
-Ramon Hendriks,45.0,9.8
-Lorenz Assignon,24.6,2.6
-Ameen Al Dakhil,27.8,1.1
-Luca Jaquez,39.9,4.3
-Finn Jeltsch,45.9,9.7
-Yanik Spalt,28.1,2.3
+Ramon Hendriks,44.9,9.8
+Lorenz Assignon,24.4,2.6
+Ameen Al Dakhil,27.6,1.1
+Luca Jaquez,39.7,4.3
+Finn Jeltsch,45.8,9.7
+Yanik Spalt,27.9,2.3
 Grischa Prömel,45.2,9.2
 Atakan Karazor,33.1,7.0
 Nikolas Nartey,29.6,2.4
@@ -308,15 +307,15 @@ Dzenan Pejcinovic,39.6,5.8
 Leo Sauer,27.9,1.2
 Daniel Heuer Fernandes,42.6,13.0
 Sander Tangvik,38.1,1.0
-Miro Muheim,34.0,4.5
-Jordan Torunarigha,36.0,5.4
-Sebastiaan Bornauw,43.6,10.9
-Mario Vuskovic,32.5,4.0
-Warmed Omari,42.3,9.2
+Miro Muheim,33.9,4.5
+Jordan Torunarigha,35.9,5.4
+Sebastiaan Bornauw,43.5,10.9
+Mario Vuskovic,32.4,4.0
+Warmed Omari,42.2,9.2
 David Møller Wolfe,36.3,12.8
 Zakaria El Ouahdi,37.7,10.0
-Louis Lemke,24.6,4.3
-Shafiq Nandja,31.0,4.0
+Louis Lemke,24.5,4.3
+Shafiq Nandja,30.8,4.0
 Jason-Dean Bissi Mouelle,23.0,0.0
 Fabio Vieira,43.8,6.5
 Bakery Jatta,27.0,1.4
@@ -334,14 +333,14 @@ Otto Stange,26.1,3.7
 Alexander Røssing-Lelesiit,27.5,4.6
 Jannes Von Diczelski,20.9,0.1
 Nahuel Nicolas Noll,48.1,14.0
-Felix Götze,43.4,4.4
+Felix Götze,43.3,4.4
 Laurin Curda,45.1,11.7
 Mattes Hansen,47.9,12.2
 Jano Ter Horst,47.1,11.9
-Jonah Sticker,41.6,1.8
-Tjark Scheller,51.9,13.9
-Ruben Müller,32.0,3.3
-Clemens Lippmann,25.8,1.9
+Jonah Sticker,41.4,1.8
+Tjark Scheller,51.8,13.9
+Ruben Müller,31.9,3.3
+Clemens Lippmann,25.6,1.9
 Tom Baack,32.8,6.8
 Raphael Obermair,38.3,11.8
 Oliver Batista Meier,34.5,1.1
@@ -358,14 +357,14 @@ Stefano Marino,41.9,9.9
 Deniz Zeitler,39.9,3.1
 Kevin Müller,47.1,0.4
 Loris Karius,52.1,13.6
-Timo Becker,44.9,7.1
-Robin Gosens,42.0,7.5
-Nikola Katic,57.6,13.6
-Maximilian Wöber,48.3,2.0
+Timo Becker,44.8,7.1
+Robin Gosens,41.9,7.5
+Nikola Katic,57.5,13.6
+Maximilian Wöber,48.1,2.0
 Hasan Kurucay,50.2,13.5
-Adrian Gantenbein,40.2,2.7
-Vitalie Becker,34.1,7.1
-Mert Can Ayhan,39.3,5.7
+Adrian Gantenbein,40.0,2.7
+Vitalie Becker,34.0,7.1
+Mert Can Ayhan,39.1,5.7
 Janik Bachmann,30.3,1.0
 Ron Schallenberg,27.7,1.1
 Dejan Ljubicic,29.7,7.8
@@ -382,14 +381,13 @@ Bryan Lasme,20.9,0.1
 Junior Adamu,37.1,6.6
 Frederik Ronnow,37.8,13.0
 Matheo Raab,13.2,1.0
-Christopher Trimmel,17.8,2.4
-Marvin Friedrich,26.4,5.5
-Josip Juranovic,29.0,2.8
-Felix Uduokhai,28.9,5.2
-Derrick Köhn,24.6,5.5
-Zeno Van Den Bosch,33.7,10.8
+Christopher Trimmel,17.6,2.4
+Marvin Friedrich,26.2,5.5
+Felix Uduokhai,28.7,5.2
+Derrick Köhn,24.4,5.5
+Zeno Van Den Bosch,33.6,10.8
 Tom Rothe,32.4,10.1
-Leopold Querfeld,37.0,7.7
+Leopold Querfeld,36.9,7.7
 Rani Khedira,26.8,10.0
 Janik Haberer,41.3,10.0
 Robert Skov,26.6,0.0
@@ -408,16 +406,16 @@ Linus Güther,28.9,0.3
 Mekhi Anthony Gray,22.6,1.3
 Daniel Batz,34.9,7.0
 Moritz Nicolas,20.2,7.0
-Kevin Diks,34.0,11.4
-Kou Itakura,23.2,5.2
-Daiki Hashioka,24.1,4.2
+Kevin Diks,33.9,11.4
+Kou Itakura,23.0,5.2
+Daiki Hashioka,23.9,4.2
 Joe Scally,33.8,12.6
 Yukhym Konoplia,20.3,0.2
 Lion Schweers,30.2,0.1
-Fabio Chiarodia,31.2,8.8
-David Herold,19.3,1.9
-Lukas Ullrich,24.9,7.5
-Jan Leszczynski,27.9,2.5
+Fabio Chiarodia,31.1,8.8
+David Herold,19.1,1.9
+Lukas Ullrich,24.8,7.5
+Jan Leszczynski,27.7,2.5
 Kevin Stöger,27.3,1.8
 Franck Honorat,45.1,6.0
 Florian Neuhaus,40.1,9.3
